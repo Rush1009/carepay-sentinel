@@ -1,0 +1,9 @@
+services:
+  carepay:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - carepay_data:/app/data
+volumes:
+  carepay_data:
