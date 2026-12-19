@@ -93,6 +93,3 @@ docs/data-contract.md     Event schema, statuses, quality rules
 .github/workflows/ci.yml  CI workflow
 ```
 
-## License
-
-MIT — see [LICENSE](LICENSE).
